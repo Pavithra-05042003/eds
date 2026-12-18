@@ -153,7 +153,6 @@
   
 html, body {
   min-height: 100%;
-  background-color: red;
 }
 
 html.adobe-ue-preview,
@@ -170,7 +169,7 @@ body {
   letter-spacing: var(--type-body-1-default-letter-spacing);
   margin: 0;
   color: var(--color-brand-700);
-  background-color: var(--background-color);
+  background-color: red;
   display: grid;
   grid-template-rows: auto 1fr auto;
   grid-template-columns: 100%;
