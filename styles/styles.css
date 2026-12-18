@@ -491,7 +491,6 @@ main > .section > div {
 
 main > .section:first-of-type {
   margin-top: 0;
-  background-color: var(--background-color);
 }
 
 @media (min-width: 900px) {
