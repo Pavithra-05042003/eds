@@ -1,10 +1,10 @@
 {
   "mappings": [
-    "/content/demo-universal-editor/:/",
-    "/content/demo-universal-editor/configuration:/.helix/config.json",
-    "/content/demo-universal-editor/metadata:/metadata.json"
+    "/content/eds/:/",
+    "/content/eds/configuration:/.helix/config.json",
+    "/content/eds/metadata:/metadata.json"
   ],
   "includes": [
-    "/content/demo-universal-editor/"
+    "/content/eds/"
   ]
 }
